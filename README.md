@@ -22,20 +22,36 @@ number in the newer project to match. Nothing else in the file changes.
 Because it learns the numbers from your reference project, it isn't tied to
 particular Premiere versions. It needs no updating when a new Premiere comes out.
 
-## Mac app (drag and drop)
+## Mac app: download and use
 
-Build it once:
+1. Go to [**Releases**](https://github.com/dyanez-arch/premiere-downgrade/releases/latest)
+   and download **`Premiere-Downgrade.zip`**. (Not the green "Code" button:
+   that zip only has the source code, not the app.)
+2. Double-click the zip to unpack it, then move **Premiere Downgrade** to your
+   Applications folder.
+3. **The first time only:** macOS will say the app can't be opened, because it
+   isn't registered with Apple. Right-click the app → **Open** → **Open**.
+   Or go to **System Settings → Privacy & Security** and click **Open Anyway**.
+
+**To use it:**
+
+- **Double-click** the app. It asks for the newer project, then for a project
+  saved in the older Premiere.
+- **Or drag both projects** onto the app icon, in any order.
+
+The converted copy is saved next to the newer project as
+`<name>_v<version>.prproj`. Open that one in the older Premiere.
+
+Python 3 is required. Most Macs used for editing already have it; if not,
+macOS offers to install it (Apple's Command Line Tools) the first time.
+
+### Building the app yourself
 
 ```sh
 ./build_app.sh
 ```
 
-This creates `dist/Premiere Downgrade.app`. Drop **both** projects onto it,
-in any order, and the converted copy is saved next to the newer project as
-`<name>_v<version>.prproj`. You can also drop just one project, or
-double-click the app, and it will ask for the files.
-
-Python 3 is required. It comes with Apple's Command Line Tools or Homebrew.
+This creates `dist/Premiere Downgrade.app` and `dist/Premiere-Downgrade.zip`.
 
 ## Command line
 
