@@ -1,0 +1,7 @@
+dist/
+__pycache__/
+*.pyc
+.DS_Store
+# never commit real projects
+*.prproj
+*.prin
